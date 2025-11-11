@@ -1,0 +1,178 @@
+body {
+  background: #f5f6fa;
+  font-family: "Inter", sans-serif;
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+.seven h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 300;
+  color: #ff5f5f;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  display: grid;
+  grid-template-columns: 1fr max-content 1fr;
+  grid-template-rows: 27px 0;
+  grid-gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+}
+.seven h1:before,
+.seven h1:after {
+  content: "";
+  display: block;
+  border-bottom: 1px solid #ff5f5f;
+  border-top: 1px solid #ff5f5f;
+  height: 5px;
+  background-color: #f5f6fa;
+}
+.subtitle {
+  text-align: center;
+  color: #555;
+  font-size: 16px;
+  margin-top: 10px;
+}
+.instructions {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* LAYOUT */
+.main-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 30px 60px;
+}
+
+/* CARDS GLASS */
+.card.glass {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* INPUT */
+.input-box {
+  width: 100%;
+  height: 120px;
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+  resize: none;
+  font-size: 16px;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.3);
+  color: #111;
+}
+
+/* UPLOAD */
+.upload-area {
+  background: rgba(255,255,255,0.3);
+  border: 2px dashed #ff5f5f;
+  text-align: center;
+  padding: 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.upload-area:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* RESULTS */
+.result-text {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  margin: 15px 0;
+}
+.matrix {
+  margin-top: 15px;
+}
+.matrix-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.matrix-label {
+  width: 80px;
+  color: #555;
+}
+.matrix-bar-container {
+  flex: 1;
+  height: 10px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 999px;
+  margin: 0 10px;
+  overflow: hidden;
+}
+.matrix-bar {
+  height: 100%;
+  border-radius: 999px;
+}
+.matrix-bar.positive {
+  background: #00c853;
+}
+.matrix-bar.negative {
+  background: #d50000;
+}
+.matrix-bar.neutral {
+  background: #757575;
+}
+.matrix-score {
+  width: 50px;
+  text-align: right;
+  color: #555;
+}
+
+/* BUTTON */
+.button-wrap {
+  position: relative;
+  display: inline-block;
+  margin-top: 20px;
+}
+button {
+  all: unset;
+  cursor: pointer;
+  padding: 10px 25px;
+  border-radius: 999px;
+  background: linear-gradient(-75deg, rgba(255,255,255,0.4), rgba(255,255,255,0.6));
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-weight: 600;
+  font-size: 16px;
+  color: #111;
+  transition: all 0.3s ease;
+}
+button:hover {
+  transform: scale(0.97);
+  background: linear-gradient(90deg, rgba(255,255,255,0.5), rgba(255,255,255,0.7));
+}
+.button-shadow {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  box-shadow: 0 0 20px rgba(255,95,95,0.2);
+  opacity: 0;
+  transition: 0.3s;
+}
+.button-wrap:hover .button-shadow {
+  opacity: 1;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 14px;
+  color: #777;
+}
